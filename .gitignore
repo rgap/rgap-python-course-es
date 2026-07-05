@@ -175,9 +175,6 @@ pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
 
-# Soluciones de los ejercicios prácticos
-solution.py
-
 # Archivos de metadatos de macOS
 .DS_Store
 # Otros
