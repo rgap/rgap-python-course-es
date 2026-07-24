@@ -29,23 +29,10 @@ python 2_edge_tts.py
 Este programa utiliza la voz neuronal `es-MX-JorgeNeural` y crea
 `audio_edge_tts.mp3`.
 
-Ejemplo local multiplataforma:
-
-```bash
-python 3_local_tts.py
-```
-
-Este programa utiliza una voz española instalada en el sistema y crea
-`audio_local.mp3`. No necesita Internet ni una API key. Requiere `ffmpeg`.
-
-- macOS: utiliza el comando `say`.
-- Windows: utiliza las voces de Windows mediante PowerShell.
-
 ## Son gratuitos y sin limites?
 
-Los tres ejemplos son gratuitos y no requieren una API key. `gTTS` y `edge-tts`
-necesitan Internet y pueden limitar solicitudes. El tercer ejemplo funciona
-localmente y su limite depende de los recursos de la computadora.
+Ambas bibliotecas se pueden usar gratis y sin una API key, pero necesitan
+Internet y pueden limitar solicitudes.
 
 ### Limites de gTTS
 
